@@ -38,22 +38,6 @@ Tourvisor menyederhanakan proses tersebut dengan menampilkan informasi akomodasi
 
 ---
 
-## 📷 Preview
-
-### Home Page
-
-> Tambahkan screenshot homepage di sini.
-
-### Accommodation Detail
-
-> Tambahkan screenshot halaman detail akomodasi di sini.
-
-### Price Comparison
-
-> Tambahkan screenshot fitur perbandingan harga di sini.
-
----
-
 ## 📐 UML Documentation
 
 Project ini dilengkapi dengan dokumentasi analisis dan perancangan sistem, meliputi:
